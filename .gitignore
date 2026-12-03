@@ -1,0 +1,12 @@
+
+
+# Local lab08 credentials and runtime data
+/.env.lab08.local
+/venv/
+**/__pycache__/
+*.pyc
+*.db
+
+# Local runtime and raw evidence
+/evidence/
+/dast/reports/zap.yaml
