@@ -6,3 +6,7 @@
 **/__pycache__/
 *.pyc
 *.db
+
+# Local runtime and raw evidence
+/evidence/
+/dast/reports/zap.yaml
